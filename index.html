@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Benaa - Construction and Renovation Services</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="hedar">
+      <div class="container">
+        <nav>
+          <div id="logo">
+            <a href="#hero">
+              <img src="img/logo3.png" alt="Logo" title="Logo" />
+            </a>
+          </div>
+
+          <div class="hamburger" id="hamburgerBtn">
+  <span></span>
+  <span></span>
+  <span></span>
+        </div>
+
+
+          <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="#Services">Services</a></li>
+            <li><a href="./Building Materials/index.html">Building Materials</a></li>
+            <li><a href="./Services/index.html">Artisans</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            
+          </ul>
+          <div class="auth-buttons">
+            <button class="btn btn-outline" onclick="openLoginModal()">
+              Login
+            </button>
+            <button class="btn btn-outline" onclick="openRegisterModal()">
+              Register
+            </button>
+          </div>
+        </nav>
+        <div class="mobile-nav" id="mobileNav">
+          <ul>
+              <li><a href="#hero" onclick="closeMobileNav()">Home</a></li>
+              <li><a href="#services" onclick="closeMobileNav()">Services</a></li>
+              <li><a href="#materials" onclick="closeMobileNav()">Building Materials</a></li>
+              <li><a href="#artisans" onclick="closeMobileNav()">Artisans</a></li>
+              <li><a href="#contact" onclick="closeMobileNav()">Contact Us</a></li>
+              <li class="mobile-auth">
+                  <button class="btn-mobile" onclick="openLoginModal(); closeMobileNav();">Login</button>
+                  <button class="btn-mobile" onclick="openRegisterModal(); closeMobileNav();">Register</button>
+              </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+      <video autoplay muted loop id="heroVideo">
+        <source src="img/video2.mp4" type="video/mp4" />
+        Your browser does not support HTML5 video.
+      </video>
+
+      <div class="hero-container">
+        <h1>Welcome to HOMEHON</h1>
+        <h2>
+          Find or offer services easily. Connect with talented providers or grow
+          your business.
+        </h2>
+        <div class="search-box">
+          <input
+            type="text"
+            class="search-hero"
+            placeholder="Search for new service..."
+          />
+          <i class="fa fa-search search-icon"></i>
+        </div>
+
+        <a href="#services" class="btn-get-started">Browse Services</a>
+        <a href="#add-service" class="btn-get-started">Add Your Service</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+      <div class="about-content-wrapper">
+        <div class="about-main">
+          <div class="about-left-col">
+            <div class="about-top">
+              <h1>
+                ABOUT <br />
+                HOMEHON
+              </h1>
+            </div>
+            <h3>
+              INSPIRATION <br />
+              & ATMOSPHERE
+            </h3>
+            <p>
+              We drew inspiration from natural textures, soft tones, and
+              timeless materials.
+            </p>
+          </div>
+
+          <div class="about-center-col">
+            <img
+              src="img/download (22).jpeg"
+              alt="Stylish armchair and side table with natural lighting."
+            />
+          </div>
+
+          <div class="about-right-col">
+            <div class="image-container">
+              <img
+                src="img/about2.jpeg"
+                alt="Minimalist bedroom with a hanging lamp."
+              />
+            </div>
+            <div class="image-container">
+              <img
+                src="img/Inst_ lipn_l ~ ваш content creator ☕️.jpeg"
+                alt="A modern rust-colored sofa."
+              />
+            </div>
+            <p>
+              The space evokes a calm and inviting atmosphere, using light,
+              geometry, and thoughtful zoning to define each area.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plus Section -->
+    <section class="plus-section">
+      <div class="plus-column">
+        <div class="plus-icon">
+          <i class="fas fa-shipping-fast"></i>
+        </div>
+        <h3 class="plus-title">Free Shipping & Returns</h3>
+        <p class="plus-description">
+          Enjoy free shipping with easy returns on all our products.
+        </p>
+      </div>
+
+      <div class="plus-column">
+        <div class="plus-icon">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <h3 class="plus-title">Money Back Guarantee</h3>
+        <p class="plus-description">
+          We stand by our products with a no-questions-asked return policy.
+        </p>
+      </div>
+
+      <div class="plus-column">
+        <div class="plus-icon">
+          <i class="fas fa-truck"></i>
+        </div>
+        <h3 class="plus-title">Free Shipping & Returns</h3>
+        <p class="plus-description">
+          Enjoy free shipping with easy returns on all our products.
+        </p>
+      </div>
+
+      <div class="plus-column">
+        <div class="plus-icon">
+          <i class="fas fa-tag"></i>
+        </div>
+        <h3 class="plus-title">Regular Sales</h3>
+        <p class="plus-description">
+          Get unbeatable prices and exclusive deals on all your needs.
+        </p>
+      </div>
+    </section>
+
+    <!-- Icon Filter Section -->
+    <section class="container">
+      <div class="icon-filter">
+        <h2><i class="fas fa-filter"></i> Filter by Service Type</h2>
+        <div class="icon-options">
+          <div class="icon-option active" data-filter="all">
+            <i class="fas fa-th"></i>
+            <span>All Services</span>
+          </div>
+          <div class="icon-option" data-filter="Painting">
+            <i class="fas fa-paint-roller"></i>
+            <span>Painting</span>
+          </div>
+          <div class="icon-option" data-filter="AC">
+            <i class="fas fa-fan"></i>
+            <span>AC Installation</span>
+          </div>
+          <div class="icon-option" data-filter="Flooring">
+            <i class="fas fa-border-style"></i>
+            <span>Flooring</span>
+          </div>
+          <div class="icon-option" data-filter="Construction">
+            <i class="fas fa-hammer"></i>
+            <span>Construction</span>
+          </div>
+          <div class="icon-option" data-filter="Repairs">
+            <i class="fas fa-tools"></i>
+            <span>Repairs</span>
+          </div>
+          <div class="icon-option" data-filter="Decoration">
+            <i class="fas fa-palette"></i>
+            <span>Decoration</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Services -->
+    <section class="container" id="Services">
+      <h2 class="section-title">Featured Services</h2>
+      <div id="servicesContainer" class="services">
+        <!-- Services will be loaded by JavaScript -->
+      </div>
+    </section>
+
+    <!-- User Dashboard -->
+    <section class="container">
+      <div id="userDashboard" class="dashboard" style="display: none">
+        <div class="dashboard-header">
+          <h2 class="user-welcome">Welcome, <span id="userName">User</span></h2>
+          <button class="btn btn-outline" onclick="logout()">Logout</button>
+        </div>
+
+        <ul class="dashboard-menu">
+          <li>
+            <a href="#" class="active" onclick="showDashboardTab('myOrders')"
+              >My Orders</a
+            >
+          </li>
+          <li>
+            <a href="#" onclick="showDashboardTab('favorites')">Favorites</a>
+          </li>
+          <li><a href="#" onclick="showDashboardTab('profile')">Profile</a></li>
+          <li>
+            <a href="#" onclick="showDashboardTab('notifications')"
+              >Notifications</a
+            >
+          </li>
+          <li>
+            <a
+              href="#"
+              onclick="showDashboardTab('becomeProvider')"
+              id="becomeProviderTab"
+              >Become a Provider</a
+            >
+          </li>
+        </ul>
+
+        <div class="dashboard-content">
+          <div id="myOrdersTab">
+            <h3>My Orders</h3>
+            <p>Here you can view and manage your service orders.</p>
+            <div id="userOrdersList"></div>
+          </div>
+
+          <div id="favoritesTab" style="display: none">
+            <h3>Favorites</h3>
+            <p>Your favorite services will appear here.</p>
+          </div>
+
+          <div id="profileTab" style="display: none">
+            <h3>Profile</h3>
+            <p>Manage your account information here.</p>
+          </div>
+
+          <div id="notificationsTab" style="display: none">
+            <h3>Notifications</h3>
+            <p>Your notifications will appear here.</p>
+          </div>
+
+          <div id="becomeProviderTabContent" style="display: none">
+            <h3>Become a Service Provider</h3>
+            <p>
+              Request to become a service provider to offer your services on our
+              platform.
+            </p>
+            <button class="btn btn-primary" onclick="requestProviderAccount()">
+              Request Provider Account
+            </button>
+          </div>
+
+          <div id="providerSection" style="display: none">
+            <h3>Provider Dashboard</h3>
+            <p>
+              As a service provider, you can manage your services, view orders,
+              and receive ratings.
+            </p>
+            <button class="btn btn-primary" onclick="showServiceForm()">
+              Add New Service
+            </button>
+
+            <h4 style="margin-top: 20px">My Services</h4>
+            <div id="providerServices" class="services"></div>
+          </div>
+
+          <div id="adminSection" style="display: none">
+            <h3>Admin Dashboard</h3>
+            <p>
+              As an admin, you can manage all users, services, and approve
+              provider requests.
+            </p>
+
+            <h4 style="margin-top: 20px">Pending Provider Requests</h4>
+            <div id="pendingRequests" class="pending-requests"></div>
+
+            <h4 style="margin-top: 20px">All Services</h4>
+            <div id="adminServices" class="services"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Modal -->
+    <div id="serviceModal" class="modal" style="display: none">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 id="serviceModalTitle">Add New Service</h3>
+          <span class="close" onclick="closeServiceModal()">&times;</span>
+        </div>
+        <form id="serviceForm">
+          <input type="hidden" id="serviceId" />
+          <div class="form-group">
+            <label for="serviceTitle">Service Title *</label>
+            <input type="text" id="serviceTitle" required />
+          </div>
+          <div class="form-group">
+            <label for="serviceDescription">Service Description *</label>
+            <textarea id="serviceDescription" rows="3" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="serviceCategory">Category *</label>
+            <select id="serviceCategory" required>
+              <option value="">Select Category</option>
+              <option value="Painting">Painting</option>
+              <option value="AC">AC Installation</option>
+              <option value="Flooring">Flooring</option>
+              <option value="Construction">Construction</option>
+              <option value="Repairs">Repairs</option>
+              <option value="Decoration">Decoration</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="servicePrice">Price (SAR) *</label>
+            <input type="number" id="servicePrice" min="0" required />
+          </div>
+          <div class="form-group">
+            <label for="serviceImage">Service Icon</label>
+            <select id="serviceImage">
+              <option value="paint-roller">Painting</option>
+              <option value="toolbox">AC Installation</option>
+              <option value="hammer">Construction</option>
+              <option value="tools">Repairs</option>
+              <option value="home">Decoration</option>
+              <option value="warehouse">Building Materials</option>
+            </select>
+          </div>
+          <div class="form-actions">
+            <button
+              type="button"
+              class="btn btn-outline"
+              onclick="closeServiceModal()"
+            >
+              Cancel
+            </button>
+            <button type="submit" class="btn btn-primary">Save Service</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <section class="slider-section container">
+      <div class="slider-header-wrapper">
+        <div class="header-left">
+          <div class="sliderp-header">
+            <div class="divider"></div>
+            <h3 class="sliderp-title">Discover Our Projects</h3>
+          </div>
+        </div>
+        <div class="slider-navigation">
+          <button class="nav-arrow prev-arrow">&larr;</button>
+          <button class="nav-arrow next-arrow">&rarr;</button>
+        </div>
+      </div>
+
+      <div class="slider-wrapper">
+        <div class="project-slider" id="project-slider">
+          <!-- Project Item 1 -->
+          <div class="project-item">
+            <div class="project-image-wrapper">
+              <img
+                src="img/slider1.jpeg"
+                class="project-image"
+                alt="Urban Classic Apartment"
+              />
+            </div>
+            <div class="project-info">
+              <h4>Urban Classic Apartment</h4>
+              <p>Modern City Living</p>
+            </div>
+          </div>
+
+          <!-- Project Item 2 -->
+          <div class="project-item">
+            <div class="project-image-wrapper">
+              <img
+                src="img/slider2.jpeg"
+                class="project-image"
+                alt="Riverside Lakeside House"
+              />
+            </div>
+            <div class="project-info">
+              <h4>Riverside Lakeside House</h4>
+              <p>Countryside Retreat</p>
+            </div>
+          </div>
+
+          <!-- Project Item 3 -->
+          <div class="project-item">
+            <div class="project-image-wrapper">
+              <img
+                src="img/slider3.jpeg"
+                class="project-image"
+                alt="Minimalist Office Space"
+              />
+            </div>
+            <div class="project-info">
+              <h4>Minimalist green House</h4>
+              <p>Functional & Aesthetic</p>
+            </div>
+          </div>
+
+          <!-- Project Item 4 -->
+          <div class="project-item">
+            <div class="project-image-wrapper">
+              <img
+                src="img/slider4.jpeg"
+                class="project-image"
+                alt="Luxury Villa Design"
+              />
+            </div>
+            <div class="project-info">
+              <h4>Luxury Villa Design</h4>
+              <p>Spacious & Elegant</p>
+            </div>
+          </div>
+
+          <!-- Project Item 5 -->
+          <div class="project-item">
+            <div class="project-image-wrapper">
+              <img
+                src="img/slider5.jpeg"
+                class="project-image"
+                alt="Boutique Hotel Lobby"
+              />
+            </div>
+            <div class="project-info">
+              <h4>Aesthetic salon</h4>
+              <p>Cozy & Welcoming</p>
+            </div>
+          </div>
+
+          <!-- Project Item 6 -->
+          <div class="project-item">
+            <div class="project-image-wrapper">
+              <img
+                src="img/slider6.jpeg"
+                class="project-image"
+                alt="Cottage Kitchen Remodel"
+              />
+            </div>
+            <div class="project-info">
+              <h4>Cottage salon Remodel</h4>
+              <p>Chic & Functional</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="full-width-container">
+        <a href="#" class="view-all-button">View All Projects</a>
+      </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback" class="container">
+      <div class="section-header">
+        <h3 class="section-title">Feedback</h3>
+        <p class="section-description">
+          Hear what our clients have to say about their experience.
+        </p>
+      </div>
+
+      <div class="feedback-grid">
+        <div class="feedback-item">
+          <i class="icon fas fa-star"></i>
+          <div class="counter-group">
+            <span class="count-number">10+</span>
+            <span class="count-text">Highly Recommended</span>
+          </div>
+        </div>
+
+        <div class="feedback-item">
+          <i class="icon fas fa-award"></i>
+          <div class="counter-group">
+            <span class="count-number">50+</span>
+            <span class="count-text">Exceptional Service</span>
+          </div>
+        </div>
+
+        <div class="feedback-item">
+          <i class="icon fas fa-heart"></i>
+          <div class="counter-group">
+            <span class="count-number">20+</span>
+            <span class="count-text">Quick & Efficient</span>
+          </div>
+        </div>
+
+        <div class="feedback-item">
+          <i class="icon fas fa-smile-beam"></i>
+          <div class="counter-group">
+            <span class="count-number">100%</span>
+            <span class="count-text">Satisfied Clients</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="call-to-action">
+      <div class="cta-container">
+        <div class="cta-content">
+          <h3 class="cta-title">Call To Action</h3>
+          <p class="cta-text">
+            Duis aute irure dolor in reprehenderit in voluptate velit esse
+            cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+            cupidatat non proident, sunt in culpa qui officia deserunt mollit
+            anim id est laborum.
+          </p>
+        </div>
+        <div class="cta-btn-container">
+          <a class="cta-btn" href="#">Call To Action</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <h3 class="section-title">Contact</h3>
+          <p class="section-description">
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+            accusantium doloremque
+          </p>
+        </div>
+      </div>
+
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d22864.11283411948!2d-73.96468908098944!3d40.630720240038435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew+York%2C+NY%2C+USA!5e0!3m2!1sen!2sbg!4v1540447494452"
+          width="100%"
+          height="380"
+          frameborder="0"
+          style="border: 0"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <div class="container mt-5">
+        <form class="contactForm">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <input type="text" name="subject" placeholder="Subject" required />
+          <textarea name="message" placeholder="Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>About Benaa</h3>
+            <p>
+              A comprehensive platform for all construction and renovation
+              services and building materials, providing integrated solutions
+              for all your needs.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Building Materials</a></li>
+              <li><a href="#">Artisans</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Our Services</h3>
+            <ul>
+              <li><a href="#">Painting and Decoration</a></li>
+              <li><a href="#">Repairs</a></li>
+              <li><a href="#">Construction Contracting</a></li>
+              <li><a href="#">Building Materials</a></li>
+              <li><a href="#">Interior Design</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Us</h3>
+            <ul>
+              <li><i class="fas fa-phone"></i> +966123456789</li>
+              <li><i class="fas fa-envelope"></i> info@benaa.com</li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> Riyadh, Saudi Arabia
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>© 2023 Benaa. All rights reserved</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Auth Modals -->
+    <div id="authModals" class="auth-modals" style="display: none">
+      <div class="auth-form">
+        <button class="close-auth" onclick="closeAuthModals()">&times;</button>
+        <div class="auth-header">
+          <h2 id="authTitle">Login</h2>
+        </div>
+        <div class="auth-body">
+          <div class="form-group" id="nameField" style="display: none">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter your password"
+            />
+          </div>
+          <div id="adminCodeSection" style="display: none">
+            <div class="form-group">
+              <label for="adminCode">Admin Code</label>
+              <input
+                type="password"
+                id="adminCode"
+                placeholder="Enter admin code"
+              />
+            </div>
+          </div>
+          <button
+            type="button"
+            class="btn btn-primary"
+            id="authActionButton"
+            onclick="handleAuth()"
+          >
+            Login
+          </button>
+        </div>
+        <div class="auth-footer">
+          <span id="authSwitch" class="auth-switch" onclick="toggleAuthForm()"
+            >Create New Account</span
+          >
+          <a href="#" style="color: var(--accent-color)">Forgot Password?</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>

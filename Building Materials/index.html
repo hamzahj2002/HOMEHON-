@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benaa - Building Materials</title>
+    <link rel="stylesheet" href="/Building Materials/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </head>
+<body>
+    <!-- Header  -->
+    <header>
+        <div class="container">
+            <nav>
+                <div id="logo" class="pull-left">
+                    <a href="#">
+                        <img src="../img/logo3.png" alt="Logo" title="Logo" />
+                    </a>
+                </div>
+                 
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../index.html#Services">Services</a></li>
+                    <li><a href="index.html">Building Materials</a></li>
+                    <li><a href="../Services/index.html">Artisans</a></li>
+                    <li><a href="../index.html#contact">Contact Us</a></li>
+                    
+                  </ul>
+                <div class="auth-buttons">
+                    <button class="btn btn-primary" onclick="openLoginModal()">Login</button>
+                    <button class="btn btn-outline" onclick="openRegisterModal()">Register</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Category Tabs -->
+    <div class="container">
+        <div class="category-tabs" id="categoryTabs">
+            <!-- Tabs will be generated dynamically -->
+        </div>
+    </div>
+
+    <!-- Building Materials Sliders -->
+    <div id="BuildingMaterials">
+        <!-- Sliders will be generated dynamically -->
+    </div>
+
+    <!-- Material Details Modal -->
+    <div id="materialDetailsModal" class="modal">
+        <div class="modal-content material-details">
+            <div class="modal-header">
+                <h3 id="materialModalTitle">Material Details</h3>
+                <span class="close" onclick="closeMaterialDetailsModal()">&times;</span>
+            </div>
+            <div class="material-details-content">
+                <img id="materialImage" src="" alt="Material Image">
+                <div class="material-info">
+                    <h3 id="materialTitle"></h3>
+                    <div class="rating" id="materialRating"></div>
+                    <p id="materialDescription"></p>
+                    <div class="price" id="materialPrice"></div>
+                    <div class="quantity-selector">
+                        <label for="materialQuantity">Quantity:</label>
+                        <button class="btn-outline qty-btn" onclick="changeQuantity(-1)">-</button>
+                        <input type="number" id="materialQuantity" value="1" min="1">
+                        <button class="btn-outline qty-btn" onclick="changeQuantity(1)">+</button>
+                    </div>
+                    <button class="purchase-btn" onclick="purchaseMaterial()">Purchase</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About Benaa</h3>
+                    <p>A comprehensive platform for all construction and renovation services and building materials, providing integrated solutions for all your needs.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Building Materials</a></li>
+                        <li><a href="#">Artisans</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="#">Painting and Decoration</a></li>
+                        <li><a href="#">Repairs</a></li>
+                        <li><a href="#">Construction Contracting</a></li>
+                        <li><a href="#">Building Materials</a></li>
+                        <li><a href="#">Interior Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +966123456789</li>
+                        <li><i class="fas fa-envelope"></i> info@benaa.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Riyadh, Saudi Arabia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2023 Benaa. All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+    <script src="/Building Materials/main.js"></script>
+    </body>
+</html>
+

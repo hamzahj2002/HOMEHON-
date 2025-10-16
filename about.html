@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Building Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        /* CSS from previous responses combined here for a single-file solution */
+        :root {
+            --light-bg: #f5f2e6;
+            --dark-text: #2f2f2f;
+            --sub-heading-color: #a0846c;
+            --heading-font: 'Cormorant Garamond', serif;
+            --body-font: 'Playfair Display', serif;
+            --wit-color: #ffffff;
+            --border: 1px solid #ffffff;
+            --hover: #ccc;
+               --main-section:#f4ebd8;
+            --dark-second:#2E5348;
+        }
+
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: var(--body-font);
+            color: var(--dark-text);
+            background-color: var(--light-bg);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            z-index: 5;
+        }
+
+        /* Navbar */
+        header {
+            position: fixed;
+            background: var(--dark-second);
+            color: white;
+            padding: 1rem 0;
+            width: 100%;
+            z-index: 20000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        header.scrolled {
+            background-color: var(--dark-second);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        #logo {
+            float: left;
+        }
+
+        #logo img {
+            padding: 0;
+            margin: -20px;
+            max-height: 60px;
+            transition: all 0.3s ease;
+        }
+
+        @media (max-width: 768px) {
+            #logo h1 {
+                font-size: 26px;
+            }
+
+            #logo img {
+                max-height: 30px;
+            }
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            align-items: center;
+        }
+
+        .nav-links li {
+            margin: 0 15px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--hover);
+        }
+
+        .auth-buttons {
+            display: flex;
+            align-items: center;
+        }
+
+        .btn {
+            margin: auto;
+            padding: 8px 20px;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .btn-primary,
+        .btn-outline {
+            background-color: transparent;
+            color: var(--wit-color);
+            border: var(--border);
+        }
+
+        .btn-primary:hover,
+        .btn-outline:hover {
+            color: var(--hover);
+            border-color: var(--hover);
+        }
+
+        /* Hero Section */
+        .heroa-section {
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            background: url(img/download\ \(24\).jpeg) no-repeat center center/cover;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .heroa-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+
+        .heroa-content {
+            position: relative;
+                z-index: 2;
+            color: var(--wit-color);
+        }
+
+        .heroa-content p {
+            font-size: 3rem;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        /* Quote Section */
+        .quote-section {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: var(--light-bg);
+        }
+
+        .quote-section h2 {
+            font-family: var(--heading-font);
+            font-size: 3rem;
+            font-weight: 400;
+            color: var(--dark-text);
+            position: relative;
+            margin: 0;
+        }
+
+     
+
+        .quote-section h2::before {
+            left: 50%;
+            transform: translate(-100%, -50%);
+        }
+
+        .quote-section h2::after {
+            right: 50%;
+            transform: translate(100%, -50%);
+        }
+
+        .quote-section p {
+            max-width: 800px;
+            margin: 20px auto 0;
+            font-size: 1.1rem;
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            padding: 0 0 80px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            padding: 0 20px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* About Content Section */
+        .about-content-section {
+            padding: 80px 0;
+        }
+
+        .about-content-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .aboutt-text {
+            flex: 1 1 50%;
+        }
+
+        .aboutt-text h3 {
+            font-family: var(--heading-font);
+            font-size: 2.5rem;
+            color: var(--sub-heading-color);
+            font-weight: 700;
+        }
+
+        .aboutt-text p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .aboutt-image {
+            flex: 1 1 40%;
+            height: 500px;
+            background: url(img/download\ \(28\).jpeg);
+            border-radius: 8px;
+        }
+
+        /* Gallery Section (Second) */
+        .about2-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 0;
+        }
+
+        .galleryy-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-second);
+            color: var(--wit-color);
+            padding: 40px 0;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-column h3 {
+            font-family: var(--heading-font);
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .footer-column p,
+        .footer-column li,
+        .footer-column a {
+            font-size: 0.9rem;
+            color: var(--wit-color);
+            text-decoration: none;
+        }
+
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-column li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column i {
+            margin-right: 10px;
+        }
+
+        .copyright {
+            text-align: center;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .about-content-grid {
+                flex-direction: column;
+            }
+
+            .aboutt-text {
+                order: 2;
+            }
+
+            .aboutt-image {
+                order: 1;
+                width: 100%;
+                height: 300px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .heroa-content p {
+                font-size: 2rem;
+            }
+
+            .quote-section h2 {
+                font-size: 2rem;
+            }
+
+            .quote-section h2::before,
+            .quote-section h2::after {
+                display: none;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="hedar">
+        <div class="container">
+          <nav>
+            <div id="logo">
+              <a href="#hero">
+                <img src="img/logo3.png" alt="Logo" title="Logo" />
+              </a>
+            </div>
+  
+            <div class="hamburger" id="hamburgerBtn">
+    <span></span>
+    <span></span>
+    <span></span>
+          </div>
+  
+  
+            <ul class="nav-links">
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About</a></li>
+              <li><a href="./index.html#Services">Services</a></li>
+              <li><a href="./Building Materials/index.html">Building Materials</a></li>
+              <li><a href="./Artisans/index.html">Artisans</a></li>
+              <li><a href="./index.html#contact">Contact Us</a></li>
+              
+            </ul>
+            <div class="auth-buttons">
+              <button class="btn btn-outline" onclick="openLoginModal()">
+                Login
+              </button>
+              <button class="btn btn-outline" onclick="openRegisterModal()">
+                Register
+              </button>
+            </div>
+          </nav>
+          <div class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="#hero" onclick="closeMobileNav()">Home</a></li>
+                <li><a href="#services" onclick="closeMobileNav()">Services</a></li>
+                <li><a href="#materials" onclick="closeMobileNav()">Building Materials</a></li>
+                <li><a href="#artisans" onclick="closeMobileNav()">Artisans</a></li>
+                <li><a href="#contact" onclick="closeMobileNav()">Contact Us</a></li>
+                <li class="mobile-auth">
+                    <button class="btn-mobile" onclick="openLoginModal(); closeMobileNav();">Login</button>
+                    <button class="btn-mobile" onclick="openRegisterModal(); closeMobileNav();">Register</button>
+                </li>
+            </ul>
+          </div>
+        </div>
+      </header>
+    <!-- Hero Section -->
+    <section class="heroa-section">
+        <div class="heroa-overlay"></div>
+        <div class="heroa-content">
+            <p>About Us</p>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section">
+        <div class="container">
+            <h2>Crafting Dreams into Reality</h2>
+            <p>"Our new home is everything we dreamed of and more. The Benaa team was professional, transparent, and
+                went above and beyond to ensure every detail was perfect. The craftsmanship is impeccable, and the
+                entire process was smooth from start to finish. We couldn't be happier with our beautiful new home."</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="img/aboutp1 (1).jpeg" alt="Modern Kitchen">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/aboutp1 (2).jpeg"
+                        alt="Living Room Design">
+                </div>
+                <div class="gallery-item">
+                    <img src="img/aboutp1 (3).jpeg" alt="Exterior Facade">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Content Section -->
+    <section class="about-content-section">
+        <div class="container about-content-grid">
+            <div class="aboutt-text">
+                <h3>Our Approach to Building</h3>
+                <p>We are a comprehensive platform for all construction and renovation services, dedicated to providing
+                    integrated solutions for your every need. Our team of expert artisans, architects, and project
+                    managers work collaboratively to bring your vision to life, ensuring every detail is executed with
+                    precision and care.</p>
+                <p>From the initial design to the final touches, we manage the entire project with transparency and
+                    professionalism. We believe in building not just houses, but long-lasting relationships based on
+                    trust and mutual respect.</p>
+                <h4>SERVICES INCLUDED:</h4>
+                <ul>
+                    <li>Full-service project management and consultation</li>
+                    <li>Architectural and interior design services</li>
+                    <li>Quality assurance and material sourcing</li>
+                    <li>On-site supervision and progress tracking</li>
+                    <li>Post-construction support and maintenance</li>
+                </ul>
+            </div>
+            <div class="aboutt-image"></div>
+        </div>
+        ]
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About Benaa</h3>
+                    <p>A comprehensive platform for all construction and renovation services and building materials,
+                        providing integrated solutions for all your needs.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Building Materials</a></li>
+                        <li><a href="#">Artisans</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="#">Residential Construction</a></li>
+                        <li><a href="#">Commercial Projects</a></li>
+                        <li><a href="#">Interior and Exterior Design</a></li>
+                        <li><a href="#">Renovation and Remodeling</a></li>
+                        <li><a href="#">Project Management</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +966123456789</li>
+                        <li><i class="fas fa-envelope"></i> info@benaa.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Riyadh, Saudi Arabia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2023 Benaa. All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
